@@ -4,6 +4,8 @@ Aplicación web de entrenamiento y evaluación sobre el proyecto
 [**tecnotree-architecture-console**](https://github.com/MrCastilloF/tecnotree-architecture-console):
 BSS/OSS, TM Forum, Open APIs, modelo SID y los flujos de integración de Tecnotree.
 
+**Demo:** <https://mrcastillof.github.io/tmf-academy/>
+
 Formato tipo curso: **4 cursos · 12 módulos · 35 lecciones · 151 preguntas**.
 Cada respuesta se explica y cita el archivo del repositorio del que sale.
 
