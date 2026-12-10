@@ -1,0 +1,11 @@
+{
+  "name": "tmf-academy",
+  "version": "1.0.0",
+  "description": "Entrenamiento y evaluacion BSS/OSS sobre el proyecto Tecnotree Architecture Console",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests",
+    "start": "python -m http.server 8080"
+  },
+  "license": "MIT"
+}
